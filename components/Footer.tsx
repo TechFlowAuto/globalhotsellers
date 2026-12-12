@@ -21,6 +21,7 @@ export default function Footer() {
             <div className="grid grid-cols-2 gap-x-10 gap-y-2 text-sm text-gray-400">
               <Link href="/guides" className="hover:text-white">Buying Guides</Link>
               <Link href="/products" className="hover:text-white">Products</Link>
+              <Link href="/seller-tools" className="hover:text-white">Seller Tools</Link>
               <Link href="/editorial-policy" className="hover:text-white">Editorial Policy</Link>
               <Link href="/how-we-test" className="hover:text-white">Review Method</Link>
               <Link href="/affiliate-disclosure" className="hover:text-white">Affiliate Disclosure</Link>

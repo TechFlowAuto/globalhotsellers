@@ -12,6 +12,7 @@ export default function Navbar() {
     { label: 'Home', href: '/' },
     { label: 'Buying Guides', href: '/guides' },
     { label: 'Products', href: '/products' },
+    { label: 'Seller Tools', href: '/seller-tools' },
     { label: 'How We Choose', href: '/editorial-policy' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' },

@@ -50,9 +50,9 @@ export default function FreeCheatSheet() {
           buyer guides
         </Link>{' '}
         or the{' '}
-        <a href="https://payhip.com/b/7LGxO" className="text-primary underline" target="_blank" rel="noopener noreferrer">
+        <Link href="/seller-tools" className="text-primary underline">
           seller toolkit
-        </a>
+        </Link>
         .
       </div>
     </div>
